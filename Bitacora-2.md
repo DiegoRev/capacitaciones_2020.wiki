@@ -1,0 +1,1 @@
+Para el nuevo desafio semanal se realizo el movimiento del robot del pato, para esto se utilizo un template que se encontraba en el git de duckietown, se comenzo a trabajar y familiarizarse en git, para esto se realizaron copias del git oficial, posteriormente se descargo, se modifico el movimiento del robot, y se actualizaron los cambios en git.
