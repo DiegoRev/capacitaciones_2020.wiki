@@ -1,1 +1,4 @@
-Welcome to the capacitaciones_2020 wiki!
+
+***
+# Bienvenidos a mi recoleccion de bitacoras del PATO PUEBLO.
+***
