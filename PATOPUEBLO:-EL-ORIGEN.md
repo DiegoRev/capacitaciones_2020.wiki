@@ -1,4 +1,4 @@
 
 ***
-Bienvenidos a mi recoleccion de bitacoras del PATO PUEBLO.
+# Bienvenidos a mi recoleccion de bitacoras del PATO PUEBLO.
 ***
