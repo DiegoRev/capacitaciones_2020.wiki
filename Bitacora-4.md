@@ -1,0 +1,5 @@
+Para el presente desafío se realizo un freno de seguridad para el duckiebot, en el cual se ocupo la detección que se realizo la semana pasada, posteriormente se calcularon constantes como el foco de la cámara, y la altura en pixeles del pato, estas son dos variables que se obtienen luego de realizar medidas, se calcula la constante k, y luego se divide en los pixeles del pato, finalmente arrojándonos el valor de una distancia aproximada.
+
+Todo esto fue visto en la pasada clase del día miércoles 7, la cual contenía la totalidad de lo que se debía hacer en este desafío semanal, a su vez lo mas complicado que se tuvo que realizar fue el calculo en base a pruebas del foco de nuestra cámara.
+
+Luego gracias a esta actividad semanal logre comprender de mejor manera como implementar una detección por CV, y a su vez como realizar cambios a los movimientos del duckiebot. 
